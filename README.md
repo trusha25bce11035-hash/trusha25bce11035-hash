@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**trusha25bce11035-hash/trusha25bce11035-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student Details
+Name: TRUSHA DHABE 
+Registration Number: 25BCE11035
+Branch: B.Tech CSE (CORE)
+Year: 2025–2029
+Course Code: CSE0001
+Course Title: Digital Literacy
+University: VIT Bhopal University
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I hope to learn
+I want to learn how to use version control the way. I hope to get better at coding by working on projects. This will help me understand how to work with people on GitHub.
+I also want to make a portfolio that shows what I can really do. This portfolio should have all the things I'm good, at and it should help me when I start working on real projects.
