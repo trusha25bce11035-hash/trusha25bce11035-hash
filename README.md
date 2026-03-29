@@ -1,12 +1,19 @@
 ## Hi there 👋
 
 Student Details
+
 Name: TRUSHA DHABE 
+
 Registration Number: 25BCE11035
+
 Branch: B.Tech CSE (CORE)
+
 Year: 2025–2029
+
 Course Code: CSE0001
+
 Course Title: Digital Literacy
+
 University: VIT Bhopal University
 
 
